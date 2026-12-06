@@ -82,7 +82,7 @@
     (holiday-fixed 5 9 "Eurooppa-päivä (liputus)")
     (holiday-fixed 5 12 "J. V. Snellmanin päivä, suomalaisuuden päivä (liputus)")
     (holiday-float 5 0 2 "Äitienpäivä (liputus)")
-    (holiday-float 5 0 3 "Kaatuneitten muistopäivä (liputus, puolitangossa)")
+    (holiday-float 5 0 3 "Kaatuneitten muistopäivä (liputus)")
 
     (holiday-fixed 6 4 "Puolustusvoimain lippujuhlan päivä (liputus)")
     (holiday-float 6 6 1 "Juhannuspäivä, Suomen lipun päivä (liputus)" 20)
